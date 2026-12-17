@@ -681,7 +681,7 @@ let previousPointerY = 0
 let rotationVelocityX = 0
 let rotationVelocityY = 0
 
-const rotationDamping = 0.985
+const rotationDamping = 0.92
 const rotationSensitivity = 0.005
 
 const pointer = new THREE.Vector2()
