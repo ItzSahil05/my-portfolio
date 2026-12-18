@@ -589,6 +589,7 @@ cubeLabels.forEach((item) => {
 
   cube.add(label)
   cubeLabelMeshes.push(label)
+  cube.scale.setScalar(0.80)
 })
 
 
